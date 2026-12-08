@@ -1,0 +1,11 @@
+{
+  "labelled_pairs": 120,
+  "DeBERTa ABSA": {
+    "accuracy": 0.667,
+    "macro_f1": 0.655
+  },
+  "VADER": {
+    "accuracy": 0.567,
+    "macro_f1": 0.536
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reviews_evaluated": 7107,
+  "aspect_pairs": 19920,
+  "spearman_absa_vs_rating": 0.65,
+  "spearman_vader_vs_rating": 0.565,
+  "polarity_accuracy_absa": 0.808,
+  "polarity_accuracy_vader": 0.768
+}

@@ -1,0 +1,13 @@
+aspect,pairs,absa_corr,vader_corr
+performance,1517,0.607,0.444
+screen,1782,0.589,0.503
+durability,1523,0.566,0.524
+seller_service,2211,0.554,0.417
+audio,751,0.54,0.463
+price,2024,0.537,0.465
+connectivity,2096,0.511,0.377
+camera,1527,0.478,0.437
+battery,1690,0.462,0.428
+software,1849,0.445,0.353
+charging,1228,0.442,0.342
+design,1722,0.326,0.34
